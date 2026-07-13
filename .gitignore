@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+
+# Apify local storage
+apify_storage/
+storage/
+.apify/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
